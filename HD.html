@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.harley-davidson.com/">
+
+<head>
+
+<body>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, orange,#fff3e0);
+            border: 10px solid black;
+            padding: 20px;
+            color: #222;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        h7,
+        h8,
+        h9,
+        h10,
+        h11,
+        h12,
+        h13 {
+            display: block;
+            text-align: center;
+            font-weight: bold;
+            text-decoration: underline;
+            margin-top: 20px;
+            text-shadow: 2px 2px 4px #000;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #000;
+        }
+
+        h2 {
+            font-size: 45px;
+            color: #111;
+        }
+
+        h3 {
+            font-size: 50px;
+            color: #222;
+        }
+
+        h4 {
+            font-size: 55px;
+            color: #333;
+        }
+
+        h5 {
+            font-size: 60px;
+            color: #444;
+        }
+
+        h6 {
+            font-size: 65px;
+            color: #555;
+        }
+
+        h7 {
+            font-size: 70px;
+            color: #666;
+        }
+
+        h8 {
+            font-size: 75px;
+            color: #777;
+        }
+
+        h9 {
+            font-size: 80px;
+            color: #888;
+        }
+
+        h10 {
+            font-size: 85px;
+            color: #999;
+        }
+
+        h11 {
+            font-size: 90px;
+            color: #aaa;
+        }
+
+        h12 {
+            font-size: 95px;
+            color: #bbb;
+        }
+
+        h13 {
+            font-size: 100px;
+            color: #ccc;
+        }
+
+        h1:hover,
+        h2:hover,
+        h3:hover,
+        h4:hover,
+        h5:hover,
+        h6:hover,
+        h7:hover,
+        h8:hover,
+        h9:hover,
+        h10:hover,
+        h11:hover,
+        h12:hover,
+        h13:hover {
+            color: orange;
+            text-shadow: 0 0 12px white;
+            transition: 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 40px;
+            font-weight: bold;
+            color: #000;
+            ;
+        }
+
+        h2 {
+            font-size: 45px;
+            font-weight: bold;
+            color: #111;
+        }
+
+        h3 {
+            font-size: 50px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        h4 {
+            font-size: 55px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        h5 {
+            font-size: 60px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        h6 {
+            font-size: 65px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        h7,
+        h8,
+        h9,
+        h10,
+        h11,
+        h12,
+        h13 {
+            display: block;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        h7 {
+            font-size: 70px;
+            color: #666;
+        }
+
+        h8 {
+            font-size: 75px;
+            color: #777;
+        }
+
+        h9 {
+            font-size: 80px;
+            color: #888;
+        }
+
+        h10 {
+            font-size: 85px;
+            color: #999;
+        }
+
+        h11 {
+            font-size: 90px;
+            color: #aaa;
+        }
+
+        h12 {
+            font-size: 95px;
+            color: #bbb;
+        }
+
+        h13 {
+            font-size: 100px;
+            color: #ccc;
+        }
+
+
+        nav {
+            background-color: black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 12px 16px;
+            margin: 4px;
+            background-color: orangered;
+            color: white;
+            font-weight: bold;
+            border-radius: 8px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #fff;
+            color: orangered;
+            border: 2px solid orangered;
+        }
+
+        .hero-content {
+            margin: 20px auto;
+            padding: 20px;
+            width: 90%;
+            background-color: #fff8f0;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+        }
+
+        p.hero-subtitle {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            margin: 15px 0;
+            text-align: justify;
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 5px solid #ff4500;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        image {
+            display: block;
+            margin: 15px auto;
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #666;
+        }
+
+        ol {
+            padding-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .page {
+            padding: 20px;
+        }
+
+        input[type="number"] {
+            box-shadow: inset 0 0 5px #aaa;
+            border: 1px solid #ccc;
+            transition: 0.3s;
+        }
+
+        input[type="number"]:focus {
+            outline: none;
+            border-color: orangered;
+            box-shadow: 0 0 8px #ff5722;
+        }
+
+        .result h2 {
+            color: #ff4500;
+        }
+
+        .bike-card {
+            background: linear-gradient(to right, #444, #222);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #000;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            margin-left: 30px;
+        }
+
+        ul li {
+            margin-top: 5px;
+        }
+
+        p.dashed {
+            border-style: dashed;
+            border-color: black;
+            border-width: 2px 0 0 0;
+            margin: 30px 0;
+        }
+    </style>
+    <h2 style="color:darkblue;font-size:xx-large" width="100%">Harley Davidson Motorcycles </h2>
+    <h3>FREEDOM ON THE WHEELS</h3>
+    <nav class="w3-bar w3-black w3-orange">
+        <a href="#Home" class="w3-button w3-bar-item">Home</a>
+        <a href="#About" class="w3-button w3-bar-item">About</a>
+        <a href="#Headquarters" class="w3-button w3-bar-item">Headquarters</a>
+        <a href="#History" class="w3-button w3-bar-item">History</a>
+        <a href="#Bikes" class="w3-button w3-bar-item">Bikes</a>
+        <a href="#Showrooms" class="w3-button w3-bar-item">Showrooms</a>
+        <a href="#Fan based project" class="w3-button w3-bar-item">Fan based project</a>
+        <a href="#Bike under your budget" class="w3-button w3-bar-item">Bike under your budget</a>
+        <a href="#Contact" class="w3-button w3-bar-item">Contact</a>
+        <img src="Harley-Davidson-Logo-History-1a-scaled-1155x770.jpg" width="100%" height=" 400px">
+        <p class="dashed"></p>
+    </nav>
+    </style>
+    <!-- Page Container -->
+    <div class="page-container"></div>
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="hero-content;heading-box">
+                <p class="hero-subtitle">Experience the legendary power and craftsmanship that has defined American
+                    motorcycling for over a century.</p>
+                <div class="hero-buttons">
+                    <div class="hero-image">
+                        <img src="https://images.pexels.com/photos/2116475/pexels-photo-2116475.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            width="100%" height="500px">
+                    </div>
+        </section>
+    </div>
+    <!--ABOUT-->
+    <div id="About" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h4 style="color:orangered;font-size:70px;">ABOUT HARLEY DAVIDSON MOTORCYCLES</h4>
+    <p class="hero-subtitle">Harley-Davidson is a legendary American motorcycle manufacturer founded in 1903 by
+        William S. Harley and Arthur Davidson in Milwaukee, Wisconsin. It is known worldwide for producing
+        heavyweight, high-performance motorcycles that represent freedom, rebellion, and adventure. With a rich
+        history spanning over a century, Harley-Davidson has become a symbol of rugged individualism and American
+        craftsmanship. Its bikes are especially famous for their powerful V-Twin engines and distinctive rumbling
+        exhaust sound, which has become a hallmark of the brand.
+
+        Harley-Davidson offers a variety of models, from cruisers like the Iron 883 and Fat Boy to touring bikes
+        such as the Road King and Street Glide. These motorcycles are not just modes of transport—they are lifestyle
+        statements, often personalized by their owners through extensive customisation options. Over the years, the
+        company has built a strong global presence, including a passionate fan base known as the Harley Owners Group
+        (H.O.G.), which organizes rides and events around the world.
+
+        Although Harley-Davidson faced challenges such as competition from modern brands, shifting market demands,
+        and environmental regulations, it continues to evolve. The company made a bold move into electric mobility
+        with its LiveWire electric motorcycle, targeting a new generation of eco-conscious riders. In India,
+        Harley-Davidson entered the market in 2009, briefly discontinued local production in 2020, but still
+        maintains its iconic status through imported models and partnerships. Overall, Harley-Davidson remains a
+        timeless brand that represents more than just motorcycles—it represents a way of life.
+    </p>
+    <!--Headquaters-->
+    <div id="Headquarters" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h5 style="color:black;font-size: 70px">HEADQUARTERS</h5>
+    <p class="hero-subtitle">The headquarters of Harley-Davidson is located in:
+
+        Milwaukee, Wisconsin, United States
+        📍 Address: 3700 W. Juneau Avenue, Milwaukee, WI 53208
+
+        This historic site has been the company's home since it was founded in 1903. Milwaukee is not only where
+        Harley-Davidson was born, but it also houses the Harley-Davidson Museum, which showcases the brand’s rich
+        heritage, classic models, memorabilia, and the evolution of its iconic motorcycles.
+
+        <image src="images.jpeg"></image>
+    </p>
+    <!--History-->
+    <div id="History" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h6 style="color:black;font-size:70px">HISTORY</h6>
+    <p class="hero-subtitle">
+        Harley-Davidson was founded in 1903 in Milwaukee, Wisconsin, by William S. Harley and
+        Arthur Davidson, along with Davidson’s brothers, Walter and William. What began in a small wooden shed grew
+        into one of the world’s most iconic motorcycle brands. By 1907, the company was officially incorporated and
+        began producing motorcycles that quickly gained popularity for their strength, performance, and rugged
+        style. In the early years, Harley-Davidson established itself in racing and law enforcement, and during
+        World War I, it supplied thousands of motorcycles to the U.S. military, proving its machines' durability and
+        reliability.
+
+        The brand reached new heights during World War II, pausing civilian production to manufacture over 90,000
+        motorcycles for military use, including the famous WLA model. After the war, Harley-Davidson became deeply
+        associated with American culture, freedom, and the rebellious spirit. This image was further strengthened in
+        the 1950s and 60s through films like Easy Rider and the rise of biker clubs such as the Hells Angels.
+        However, in the 1970s, the company faced serious challenges due to rising competition from Japanese
+        manufacturers like Honda and Yamaha, as well as quality control issues.
+
+        A major turnaround came in 1981 when a group of Harley executives bought the company back from AMF (American
+        Machine and Foundry), focusing on quality improvement, brand loyalty, and innovation. This revival led to
+        Harley’s strong comeback in the 1980s and 90s, with events like Sturgis Rally and the creation of the Harley
+        Owners Group (H.O.G.) enhancing community and loyalty. The company expanded globally and built a lifestyle
+        around its motorcycles, emphasising personalisation and heritage.
+
+        In the 2000s, Harley-Davidson continued to grow but also faced a changing market. It responded by innovating
+        and entering new segments like electric mobility, launching its first electric motorcycle, the LiveWire, in
+        2019. Although it ended local manufacturing in India in 2020, Harley still holds strong global influence.
+        With over 120 years of legacy, Harley-Davidson remains a powerful symbol of freedom, rebellion, and the open
+        road, continuously adapting to modern times while preserving its iconic identity.
+        <image src="images (1).jpeg"></image>
+    </p>
+    <!--BIKES-->
+    <div id="Bikes" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h7 style="color:black;font-size:70px">BIKES</h7>
+    <p class="hero-subtitle">Harley-Davidson motorcycles are known for their powerful engines, iconic designs, and
+        deep-rooted legacy in American motorcycling culture.
+        The brand offers a wide variety of bikes, each built to
+        deliver a unique riding experience—from classic cruisers to modern performance machines. Models like the
+        Iron 883 and Forty-Eight appeal to riders who love vintage aesthetics and urban agility, while heavyweight
+        bikes like the Fat Boy and Heritage Classic are known for their bold looks and highway comfort.
+        For long-distance touring, Harley offers fully loaded models such as the Street Glide and Road Glide,
+        equipped
+        with advanced infotainment systems and comfortable ergonomics. Harley-Davidson has also stepped into the
+        adventure segment with the Pan America 1250, and into electric innovation with the LiveWire, combining
+        heritage with modern technology.
+        Each bike reflects the brand’s core values of freedom, individuality, and a
+        passion for the open road.
+        <h7>List of Harley-Davidson Motorcycles</h7>
+    <ol>
+        <li>Iron 883</li>
+        <image src="2015-2016-Harley-Davidson-Iron-883-first-impressions-web.jpg"></image>
+        <li>Forty-Eight</li>
+        <image src="48-9-scaled.jpg" width="50%"></image>
+        <li>Fat Boy</li>
+        <image src="images (2).jpeg" width="50%"></image>
+        <li>Street Glide</li>
+        <image src="3dab211a0e065376918b6a9d0f24e5be_3b3fcff84b3bf049.jpg" width="50%"></image>
+        <li>Road Glide</li>
+        <image src="505.jpeg" width="50%"></image>
+        <li>Sportster S</li>
+        <image src="images (3).jpeg" width="30%"></image>
+        <li>Heritage Classic</li>
+        <image src="2017-harley-davidson-fat-boy_827x510_61504877764.jpg" width="30%"></image>
+        <li>Softail Standard</li>
+        <image src="images (4).jpeg" width="30%"></image>
+        <li>Pan America 1250</li>
+        <image src="images (5).jpeg"></image>
+        <li>LiveWire (Electric)</li>
+        <image src="2020-Harley-Davidson-LiveWire-Review.jpg" width="30%"></image>
+        <li>Breakout</li>
+        <image src="dark-horse-beitragsbild-545x364.jpg.pagespeed.ce.L5GIjxlD4o.jpg" width="30%"></image>
+        <li>Street Bob</li>
+        <image src="images (6).jpeg" width="30%"></image>
+        <li>Road King</li>
+        <image src="images (7).jpeg" width="30%"></image>
+        <li>Low Rider S</li>
+        <image src="783324A2-A128-40D7-A15F-6A110AA31C18.jpg" width="30%"></image>
+        <li>CVO Street Glide</li>
+        <image src="images (8).jpeg" width="30%"></image>
+    </ol>
+    </p>
+    <!--SHOWROOMS-->
+    <div id="Showrooms" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h8 style="color:black;font-size:70px;">SHOWROOMS</h8>
+    <p class="hero-subtitle;font-size:70px">🌍 Global Dealer Network
+    <ol>
+        <li>Harley‑Davidson operates over 1,400 independently‑owned dealerships worldwide, spanning nearly 100
+            countries.
+        </li>
+
+
+        <li>According to one source, the U.S. alone accounts for about 700 dealers, with the remainder distributed
+            across Europe, Asia‑Pacific, Canada, and Latin America.</li>
+
+
+
+        <li> A Russian‑language summary from 2024 estimates approximately 1,224 dealerships globally (570 in the U.S.,
+            48.
+            in Canada, 314 in Europe, 263 in Asia, and 29 in Latin America)</li>
+
+
+        <li> Despite some closures in the U.S. in 2024–2025 (e.g. San Francisco, New York City, Florida), the total
+            still
+            remains around 650–700 active U.S. dealerships.</li>
+    </ol>
+    <p class="hero-subtitle;font-size:70px"> India Showroom Network</p>
+    <ol>
+        <li>Harley‑Davidson launched in India in 2009, opened its first dealerships in 2010, and built an assembly plant
+            in Bawal, Haryana by 2011</li>
+        <li>By 2020, it had around 29 dealership facilities across Delhi, Mumbai, Bengaluru, Chennai, Chandigarh,
+            Jaipur, Pune, Goa, Ahmedabad, Hyderabad, Kochi, Ranchi, and Ludhiana, among others.</li>
+        <p class="hero-subtitle;font-size:70px">Current Status (As of mid‑2025)</p>
+        <li>After exiting direct sales operations in India in September 2020, Harley‑Davidson now sells motorcycles
+            through a partnership with Hero MotoCorp.</li>
+        <li>As of July 2025, there are approximately 29 Harley‑Davidson dealers in India, spread across 15 states and 21
+            cities, including a presence in Lucknow.</li>
+        <li>BikeWale indicates up to 228 showrooms listed across 151 cities—but many are lead directories aggregated
+            beyond authorized dealers, so the count of active authorized showrooms is closer to 29.</li>
+        <p class="hero-subtitle;font-size:50px">In-Lucknow</p>
+        <li>In Lucknow alone, there are 2 authorized Harley‑Davidson showrooms: United Harley‑Davidson and Premia
+            Mosaram Auto Sales.</li>
+    </ol>
+    </p>
+    <!--Fan based project-->
+    <div id="Fan based project" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h9 style="color:black;font-size:70px">FAN BASED PROJECT</h9>
+    <p class="hero-subtitle;font-size:70px">This HTML project is a fan-made tribute to Harley-Davidson, created entirely
+        by me as part of a passion-driven initiative to honor one of the most iconic motorcycle brands in the world.
+        Through this website, I aimed to blend web development skills with a deep admiration for the Harley legacy. The
+        project features multiple sections, including an overview of Harley-Davidson's history, its global and Indian
+        showroom network, its headquarters in Milwaukee, and a detailed listing of some of its most legendary
+        motorcycles like the Fat Boy, Street Glide, and the electric LiveWire.
+
+        What makes this project unique is its enthusiastic, fan-centric approach—the layout, color themes, and images
+        have all been chosen to reflect the boldness, freedom, and raw power associated with Harley-Davidson bikes. The
+        navigation is designed for smooth user experience, and each section is enriched with visuals and styled content
+        to maintain both aesthetic appeal and information value.
+
+        Beyond just a technical assignment, this project is a personal expression of admiration for Harley-Davidson’s
+        spirit of adventure and rebellion. It represents how a motorcycle is more than just a machine—it’s a way of
+        life. Whether it’s the roar of the V-Twin engine, the long highway rides, or the vibrant community of Harley
+        riders, this project is a salute to it all.
+        <image src="2856046de0eed2cd273107d583ddfcb4.jpg" width="50%"></image>
+
+        <!--Bike under your budget-->
+    <div id="Bike under your budget" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h10 style="color:black;font-size:70px;">BIKE UNDER YOUR BUDGET</h10>
+    <p class="hero-subtitle"></p>
+    <style>
+        input,
+        button {
+            padding: 10px;
+            margin: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        input {
+            width: 200px;
+        }
+
+        button {
+            background-color: orange;
+            color: #000;
+            cursor: pointer;
+        }
+
+        .result {
+            margin-top: 30px;
+        }
+
+        .bike-card {
+            background-color: #222;
+            margin: 10px auto;
+            padding: 20px;
+            width: 60%;
+            border: 1px solid #555;
+            border-radius: 10px;
+        }
+    </style>
+
+    <h11>🔍 Search Harley Bikes by Budget</h11>
+    <p>Enter your max budget (in INR):</p>
+    <input type="number" id="budgetInput" placeholder="e.g., 1000000">
+    <button onclick="searchBikes()">Search</button>
+
+    <div class="result" id="result"></div>
+    <script>
+        const bikes = [
+            { name: "Harley Street 750", price: 600000 },
+            { name: "Harley Iron 883", price: 1050000 },
+            { name: "Harley Forty-Eight", price: 1250000 },
+            { name: "Harley Fat Bob", price: 1700000 },
+            { name: "Harley Street Glide Special", price: 3100000 },
+            { name: "Harley Road King", price: 2700000 }
+        ];
+
+        function searchBikes() {
+            const budget = parseInt(document.getElementById('budgetInput').value);
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = "";
+
+            if (isNaN(budget)) {
+                resultDiv.innerHTML = "<p>Please enter a valid number.</p>";
+                return;
+            }
+
+            const filteredBikes = bikes.filter(bike => bike.price <= budget);
+
+            if (filteredBikes.length === 0) {
+                resultDiv.innerHTML = "<p>No Harley bikes found under your budget.</p>";
+            } else {
+                resultDiv.innerHTML = "<h2>Matching Bikes:</h2>";
+                filteredBikes.forEach(bike => {
+                    resultDiv.innerHTML += `
+                        <div class="bike-card">
+                            <h12>${bike.name}</h12>
+                            <p>Price: ₹${bike.price.toLocaleString()}</p>
+                        </div>
+                    `;
+                });
+            }
+        }
+    </script>
+
+    <!--CONTACT-->
+    <div id="Contact" class="page active"></div>
+    <section class="hero"></section>
+    <div class="hero-content"></div>
+    <h13 style="color:black;font-size:70px">CONTACT</h13>
+    <p class="hero-subtitle ;font-size=70px"> The contacts for Harley davidson showrooms in Lucknow are</p>
+    <ol>
+        <li>United Harley‑Davidson</li>
+        <ul>
+            <li>Phone: 0522‑4066936
+                Address: Ground Floor, TCG/1 AV/3, BBD Viraj Towers, Vibhuti Khand, Lucknow – 226002, Uttar Pradesh
+            </li>
+        </ul>
+        <li>United Harley‑Davidson</li>
+        <ul>
+            <li>Phone: 72350‑00307
+                Address: Plot 655, 1st Floor, Uttardhauna Tiwariganj, Ayodhya Road, Lucknow – 227105, Uttar Pradesh</li>
+        </ul>
+    </ol>
+    </p>
+</body>
+</head>
+
+</html>
